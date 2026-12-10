@@ -97,7 +97,7 @@
     "@testing-library/user-event": "^14.6.1",
     "@vitejs/plugin-react": "^6.0.3",
     "@vitest/coverage-v8": "^4.1.12",
-    "eslint": "^8.57.1",
+    "eslint": "^10.16.0",
     "eslint-config-react-app": "^7.0.1",
     "jsdom": "^29.1.1",
     "redux-mock-store": "^1.5.5",
