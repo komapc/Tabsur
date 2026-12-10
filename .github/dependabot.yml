@@ -1,0 +1,22 @@
+version: 2
+updates:
+  # npm: one grouped PR a month per package.json for minor/patch updates; a major
+  # update gets its own PR. Security alerts are on separately.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      minor-and-patch:
+        update-types: [minor, patch]
+  - package-ecosystem: npm
+    directory: /client
+    schedule:
+      interval: monthly
+    groups:
+      minor-and-patch:
+        update-types: [minor, patch]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
