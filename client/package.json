@@ -29,7 +29,7 @@
     "react-geocode": "^2.0.1",
     "react-helmet-async": "^3.0.0",
     "react-redux": "^9.3.0",
-    "react-router-dom": "^7.18.1",
+    "react-router-dom": "^7.18.7",
     "react-step-wizard": "^5.3.11",
     "react-swipeable": "^7.0.2",
     "redux": "^5.0.1",
@@ -66,7 +66,9 @@
     "@grpc/grpc-js": "^1.13.6",
     "sockjs": {
       "uuid": "^11.1.1"
-    }
+    },
+    "rimraf": "^6.1.2",
+    "glob": "^14.0.6"
   },
   "scripts": {
     "start": "vite",
